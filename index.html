@@ -78,15 +78,15 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#about">Skip to content</a>
+  <a class="skip" href="#sponsors">Skip to content</a>
 
   <header class="nav" id="nav">
     <a class="nav__logo" href="#top">HackLancs</a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="#sponsors">Sponsors</a>
       <a href="#about">About</a>
       <a href="#schedule">Schedule</a>
-      <a href="#sponsors">Sponsors</a>
       <a href="#faq">FAQs</a>
       <a href="https://discord.gg/QNuVBameU" target="_blank" rel="noopener">Discord</a>
     </nav>
@@ -110,6 +110,42 @@
           <a class="btn btn--ghost" href="https://discord.gg/QNuVBameU" target="_blank" rel="noopener">Join the Discord</a>
           <a class="btn btn--ghost" href="#sponsors">Sponsor the event</a>
         </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Sponsors: banners on the aqueduct ───────────── -->
+    <section class="section sponsors" id="sponsors">
+      <div class="wrap">
+        <p class="eyebrow">Hang your banner</p>
+        <h2>Sponsors</h2>
+        <p class="lead">HackLancs puts your team in a room with motivated student builders for a full day. Set a challenge, run a workshop, meet the people you'd like to hire.</p>
+        <ul class="sponsor-stats">
+          <li><strong>~100</strong><span>student hackers</span></li>
+          <li><strong>12 hours</strong><span>in the room with them</span></li>
+          <li><strong>From £500</strong><span>packages, or build your own</span></li>
+        </ul>
+      </div>
+      <div class="aqueduct">
+        <canvas class="aqueduct__deck" data-strip="deck" aria-hidden="true"></canvas>
+        <!-- TODO: swap these for sponsor logos -->
+        <ul class="banners wrap">
+          <li class="banner banner--rose"><span>Your logo here</span></li>
+          <li class="banner banner--gold"><span>Your logo here</span></li>
+          <li class="banner banner--teal"><span>Your logo here</span></li>
+        </ul>
+      </div>
+      <div class="wrap partners">
+        <h3 class="partners__title">In partnership with</h3>
+        <ul class="partners__list">
+          <li><a class="partner px-box" href="https://lovable.dev/" target="_blank" rel="noopener"><img src="assets/partners/lovable.png" alt="Lovable" width="960" height="175" loading="lazy"></a></li>
+          <li><a class="partner partner--logo-tall px-box" href="https://compsoc.io/" target="_blank" rel="noopener"><img src="assets/partners/lu-compsoc.png" alt="LU CompSoc" width="256" height="256" loading="lazy"></a></li>
+          <li><a class="partner partner--wide px-box" href="https://www.lancaster.ac.uk/scc/" target="_blank" rel="noopener"><img src="assets/partners/lancaster-scc.svg" alt="Lancaster University School of Computing and Communications" width="900" height="130" loading="lazy"></a></li>
+          <li><a class="partner px-box" href="https://hackathons.org.uk/" target="_blank" rel="noopener"><img src="assets/partners/hackathons-uk.svg" alt="Hackathons UK" width="282" height="77" loading="lazy"></a></li>
+        </ul>
+      </div>
+      <div class="wrap center">
+        <!-- TODO: add sponsor-pack.pdf to the repo and link it here directly -->
+        <a class="btn btn--primary" href="mailto:sponsors@hacklancs.com?subject=Sponsor%20pack%20request">Request the sponsor pack</a>
       </div>
     </section>
 
@@ -170,43 +206,6 @@
             <li class="slot"><canvas class="sprite" data-sprite="chest" aria-hidden="true"></canvas><strong>Mystery categories</strong><span>Locked</span></li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- ───────────── Sponsors: banners on the aqueduct ───────────── -->
-    <section class="section sponsors" id="sponsors">
-      <div class="canal canal--right" aria-hidden="true"></div>
-      <div class="wrap">
-        <p class="eyebrow">Hang your banner</p>
-        <h2>Sponsors</h2>
-        <p class="lead">HackLancs puts your team in a room with motivated student builders for a full day. Set a challenge, run a workshop, meet the people you'd like to hire.</p>
-        <ul class="sponsor-stats">
-          <li><strong>~100</strong><span>student hackers</span></li>
-          <li><strong>12 hours</strong><span>in the room with them</span></li>
-          <li><strong>From £500</strong><span>packages, or build your own</span></li>
-        </ul>
-      </div>
-      <div class="aqueduct">
-        <canvas class="aqueduct__deck" data-strip="deck" aria-hidden="true"></canvas>
-        <!-- TODO: swap these for sponsor logos -->
-        <ul class="banners wrap">
-          <li class="banner banner--rose"><span>Your logo here</span></li>
-          <li class="banner banner--gold"><span>Your logo here</span></li>
-          <li class="banner banner--teal"><span>Your logo here</span></li>
-        </ul>
-      </div>
-      <div class="wrap partners">
-        <h3 class="partners__title">In partnership with</h3>
-        <ul class="partners__list">
-          <li><a class="partner px-box" href="https://lovable.dev/" target="_blank" rel="noopener"><img src="assets/partners/lovable.png" alt="Lovable" width="960" height="175" loading="lazy"></a></li>
-          <li><a class="partner partner--logo-tall px-box" href="https://compsoc.io/" target="_blank" rel="noopener"><img src="assets/partners/lu-compsoc.png" alt="LU CompSoc" width="256" height="256" loading="lazy"></a></li>
-          <li><a class="partner partner--wide px-box" href="https://www.lancaster.ac.uk/scc/" target="_blank" rel="noopener"><img src="assets/partners/lancaster-scc.svg" alt="Lancaster University School of Computing and Communications" width="900" height="130" loading="lazy"></a></li>
-          <li><a class="partner px-box" href="https://hackathons.org.uk/" target="_blank" rel="noopener"><img src="assets/partners/hackathons-uk.svg" alt="Hackathons UK" width="282" height="77" loading="lazy"></a></li>
-        </ul>
-      </div>
-      <div class="wrap center">
-        <!-- TODO: add sponsor-pack.pdf to the repo and link it here directly -->
-        <a class="btn btn--primary" href="mailto:sponsors@hacklancs.com?subject=Sponsor%20pack%20request">Request the sponsor pack</a>
       </div>
     </section>
 
@@ -314,9 +313,9 @@
         <p>A student hackathon at Lancaster University, in partnership with LU CompSoc.</p>
       </div>
       <nav aria-label="Footer">
+        <a href="#sponsors">Sponsors</a>
         <a href="#about">About</a>
         <a href="#schedule">Schedule</a>
-          <a href="#sponsors">Sponsors</a>
         <a href="#faq">FAQs</a>
         <a href="code-of-conduct/">Code of conduct</a>
         <a href="mailto:sponsors@hacklancs.com">Sponsor us</a>
