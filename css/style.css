@@ -318,6 +318,7 @@ h1 {
 }
 /* partners: plain dark tiles so each logo sits on a clean background, per their brand rules */
 .partners { margin: 0 auto 40px; text-align: center; }
+.aqueduct[hidden] + .partners { margin-top: 56px; }   /* no banners above to space it */
 .partners__title { font-size: 1.375rem; color: var(--muted); margin: 0 0 16px; }
 .partners__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
 .partners__list li { flex: 0 1 240px; }
