@@ -65,7 +65,7 @@ If you change what's collected, update the privacy notice at `privacy/index.html
 ## 4. Check the form, then switch sign-up on
 
 1. In `js/config.js`, set `titoEvent` to your `<account>/<event>`, for example `'hacklancs/2027'`. Leave `signupOpen: false`.
-2. Push, then open [hacklancs.com/signup/?preview](https://hacklancs.com/signup/?preview). The form shows there for you to test while the rest of the site still says "Applications open soon".
+2. Push, then open [hacklancs.com/signup/?preview](https://hacklancs.com/signup/?preview). The form shows there for you to test while the rest of the site still says "Applications open soon". The box stays empty while the Tito event is still a draft: activate the event first. Put the ticket on sale too if you want to do a test sign-up. GitHub Pages caches `config.js` for up to 10 minutes, so a hard refresh may be needed after a change.
 3. Do a test sign-up, check the answers appear in Tito, then delete the test registration.
 4. When you're ready to open, set `signupOpen: true` and push. Every "Register interest" button becomes "Sign up" and points at /signup/.
 
