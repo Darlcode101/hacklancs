@@ -274,7 +274,7 @@
     <!-- ───────────── Apply ───────────── -->
     <section class="section apply" id="apply">
       <img class="duck" src="assets/duck.png" alt="" width="545" height="241" loading="lazy">
-      <!-- Shown until a Tito event is set in js/site.js -->
+      <!-- Shown until sign-up is switched on in js/config.js -->
       <div class="wrap wrap--narrow center" id="apply-soon">
         <p class="eyebrow">Ready, player one?</p>
         <h2>Applications open soon</h2>
@@ -285,13 +285,15 @@
         </div>
         <p class="note">We only use your details to contact you about HackLancs, and never share them.</p>
       </div>
-      <!-- Shown once a Tito event is set: sign-up happens here through Tito -->
-      <div class="wrap wrap--narrow center" id="apply-tito" hidden>
+      <!-- Shown once sign-up is switched on in js/config.js -->
+      <div class="wrap wrap--narrow center" id="apply-open" hidden>
         <p class="eyebrow">Ready, player one?</p>
-        <h2>Sign up</h2>
-        <p class="lead">Grab your free ticket below. Sign-up is handled by Tito.</p>
-        <div class="tickets px-box" id="tito-mount"></div>
-        <p class="note">Widget not loading? <a id="tito-link" href="https://ti.to/">Sign up on Tito instead</a>.</p>
+        <h2>Sign-up is open</h2>
+        <p class="lead">Grab your free place for Saturday 6 March 2027. It takes about five minutes.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="signup/">Sign up</a>
+          <a class="btn btn--ghost" href="https://discord.gg/QNuVBameU" target="_blank" rel="noopener">Join the Discord</a>
+        </div>
       </div>
     </section>
   </main>
@@ -308,6 +310,7 @@
         <a href="#schedule">Schedule</a>
         <a href="#faq">FAQs</a>
         <a href="code-of-conduct/">Code of conduct</a>
+        <a href="privacy/">Privacy</a>
         <a href="mailto:sponsors@hacklancs.com">Sponsor us</a>
       </nav>
       <div>
@@ -319,6 +322,7 @@
     </div>
   </footer>
 
+  <script src="js/config.js"></script>
   <script src="js/scene.js"></script>
   <script src="js/site.js"></script>
 </body>

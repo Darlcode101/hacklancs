@@ -181,6 +181,11 @@ h1 {
 .hero__tag { color: var(--muted); font-size: clamp(1rem, 2.4vw, 1.25rem); margin-top: 6px; }
 .hero__cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 24px; }
 
+/* short standalone pages (sign-up): keep the footer at the bottom of the window */
+.page-fill { min-height: 100svh; display: flex; flex-direction: column; }
+.page-fill main { flex: 1; }
+.page-fill .bullets + p { margin-top: 14px; }
+
 /* ── Sections ── */
 .section { position: relative; padding: clamp(48px, 7vw, 80px) 0; scroll-margin-top: var(--nav-h); }
 .section > .wrap, .section > .aqueduct { position: relative; z-index: 1; }

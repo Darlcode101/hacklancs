@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up · HackLancs 2027</title>
+  <meta name="description" content="Sign up for HackLancs 2027, the free student hackathon at Lancaster University on Saturday 6 March 2027.">
+  <meta name="theme-color" content="#0d0b26">
+  <link rel="canonical" href="https://hacklancs.com/signup/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/jersey-20-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-fill">
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="nav">
+    <a class="nav__logo" href="../">HackLancs</a>
+    <a class="btn btn--ghost btn--small nav__apply" href="../">Back to the site</a>
+  </header>
+
+  <main id="content">
+    <section class="section">
+      <!-- Shown while sign-up is switched off in js/config.js -->
+      <div class="wrap wrap--narrow center" id="signup-closed">
+        <p class="eyebrow">Ready, player one?</p>
+        <h1 class="h2">Sign-up isn't open yet</h1>
+        <p class="lead">Register your interest and you'll be the first to know when places open for Saturday 6 March 2027.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="../interest/">Register interest</a>
+          <a class="btn btn--ghost" href="https://discord.gg/QNuVBameU" target="_blank" rel="noopener">Join the Discord</a>
+        </div>
+      </div>
+
+      <!-- Shown once sign-up is switched on in js/config.js. The questions themselves are set in Tito: see docs/tito-setup.md -->
+      <div class="wrap wrap--narrow" id="signup-open" hidden>
+        <p class="eyebrow">Ready, player one?</p>
+        <h1 class="h2">Sign up for HackLancs 2027</h1>
+        <p class="lead">A free place at Lancaster's student hackathon on Saturday 6 March 2027. It takes about five minutes.</p>
+
+        <h2 class="h3">Before you start</h2>
+        <p>We'll ask for:</p>
+        <ul class="bullets">
+          <li>Your university, course and year of study</li>
+          <li>Your T-shirt size</li>
+          <li>Any dietary or accessibility requirements</li>
+          <li>An emergency contact for the day</li>
+        </ul>
+        <p>You'll also need to confirm you'll be 18 or over on the day, and agree to our <a href="../code-of-conduct/">code of conduct</a> and <a href="../privacy/">privacy notice</a>.</p>
+
+        <div class="tickets px-box" id="tito-mount"></div>
+        <p class="note">Form not loading? <a id="tito-link" href="https://ti.to/">Sign up on Tito instead</a>. Stuck? Email <a href="mailto:hello@hacklancs.com">hello@hacklancs.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 HackLancs · A student hackathon at Lancaster University, in partnership with LU CompSoc.</p>
+    </div>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script>
+    (() => {
+      const cfg = window.HACKLANCS || {};
+      // ?preview lets organisers check the Tito form before switching sign-up on
+      const preview = new URLSearchParams(location.search).has('preview');
+      if (!cfg.titoEvent || !(cfg.signupOpen || preview)) return;
+
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = 'https://css.tito.io/v1.1';
+      document.head.appendChild(css);
+      const js = document.createElement('script');
+      js.src = 'https://js.tito.io/v2';
+      js.async = true;
+      document.head.appendChild(js);
+
+      const widget = document.createElement('tito-widget');
+      widget.setAttribute('event', cfg.titoEvent);
+      document.getElementById('tito-mount').appendChild(widget);
+      document.getElementById('tito-link').href = 'https://ti.to/' + cfg.titoEvent;
+      document.getElementById('signup-closed').hidden = true;
+      document.getElementById('signup-open').hidden = false;
+      if (!cfg.signupOpen) {
+        const meta = document.createElement('meta');
+        meta.name = 'robots';
+        meta.content = 'noindex';
+        document.head.appendChild(meta);
+      }
+    })();
+  </script>
+</body>
+</html>
