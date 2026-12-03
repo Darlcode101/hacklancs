@@ -17,7 +17,7 @@ The event's address is `https://ti.to/<account>/<event>`. You'll need the `<acco
 
 - **Name:** Hacker
 - **Price:** free
-- **Quantity:** the venue capacity (about 100)
+- **Quantity:** 200
 - **Description:** "A free place at HackLancs 2027. Food and drink included."
 - Tick **one ticket per person** if Tito offers it, so nobody books a place for someone else.
 

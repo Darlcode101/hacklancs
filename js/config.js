@@ -11,5 +11,5 @@
  * The questions people are asked live in Tito: see docs/tito-setup.md. */
 window.HACKLANCS = {
   signupOpen: false,
-  titoEvent: '',
+  titoEvent: 'hacklancs/2027',
 };
