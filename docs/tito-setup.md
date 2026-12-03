@@ -47,6 +47,7 @@ Tito already asks for name and email. Add these under **Questions**, attach ever
 | Do you have any accessibility requirements? | Long text | No | |
 | Emergency contact name | Text | Yes | |
 | Emergency contact phone number | Text | Yes | |
+| Upload your CV (optional) | File | No | Tito's limit is 5MB |
 
 ### Agreements
 
@@ -58,7 +59,9 @@ These are the legal and consent questions. The first three must be ticked to fin
 | I have read and agree to the HackLancs code of conduct (hacklancs.com/code-of-conduct). | Single checkbox | Yes |
 | I have read the HackLancs privacy notice (hacklancs.com/privacy) and agree to my details being used to run the event. | Single checkbox | Yes |
 | There will be a photographer on the day. Are you happy to appear in photos and videos HackLancs shares? | Radio: "Yes, that's fine" · "No, please leave me out" | Yes, but either answer is fine |
-| Share my name, email, university and course with HackLancs sponsors so they can contact me about jobs and internships. | Single checkbox | No |
+| Share my name, email, university, course and CV (if I uploaded one) with HackLancs sponsors so they can contact me about jobs and internships. | Single checkbox | No |
+
+Then use **Reorder** on the Questions page so they appear in the order above, with the CV straight before the agreements. Tito doesn't keep the order you added them in.
 
 If you change what's collected, update the privacy notice at `privacy/index.html` to match.
 
