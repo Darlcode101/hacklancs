@@ -325,6 +325,22 @@ h1 {
 .partner { display: grid; place-items: center; height: 112px; padding: 24px 32px; background: var(--navy-900); transition: transform .15s; }
 .partner:hover { transform: translateY(calc(var(--px) * -1)); }
 .partner img { display: block; max-width: 100%; max-height: 44px; width: auto; height: auto; }
+/* sponsors: dark tiles with each company's own light-on-dark logo (coloured mark, white wordmark),
+   clear space at least the height of the logo's letters. Logo size steps up with the tier, as the sponsor pack promises. */
+.tier + .tier { margin-top: 36px; }
+.tier__name { --c: var(--muted); display: inline-block; margin: 0 0 16px; padding: 4px 14px; font-size: 1.25rem; letter-spacing: .04em; color: var(--c); border: var(--px) solid var(--c); }
+.tier--king { --c: #ff6b81; }
+.tier--gold { --c: var(--window); }
+.tier--silver { --c: #d4d4e6; }
+.tier--bronze { --c: #e0a07a; }
+.tier .tier__name { color: var(--c); border-color: var(--c); }
+.partner--sponsor { --h: 136px; --logo: 48px; height: var(--h); padding: 0 44px; }
+.partner--sponsor img { width: 100%; max-height: var(--logo); }
+.tier--king li { flex-basis: 520px; }   .tier--king .partner--sponsor { --h: 200px; --logo: 80px; }
+.tier--gold li { flex-basis: 380px; }   .tier--gold .partner--sponsor { --h: 160px; --logo: 60px; }
+.tier--silver li { flex-basis: 300px; }
+.tier--bronze li { flex-basis: 240px; } .tier--bronze .partner--sponsor { --h: 112px; --logo: 40px; padding: 0 32px; }
+.tier--supporter li { flex-basis: 180px; } .tier--supporter .partner--sponsor { --h: 88px; --logo: 30px; padding: 0 24px; }
 .banner--rose { --c: var(--accent); }
 .banner--gold { --c: var(--window); }
 .banner--teal { --c: #86c4ad; }

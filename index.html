@@ -113,7 +113,7 @@
       </div>
     </section>
 
-    <!-- ───────────── Sponsors: partners, plus banners on the aqueduct once confirmed ───────────── -->
+    <!-- ───────────── Sponsors: sponsor tiers and partners (aqueduct banners kept for later) ───────────── -->
     <section class="section sponsors" id="sponsors">
       <!-- Hidden until there are sponsors: swap in their logos and remove `hidden` -->
       <div class="aqueduct" hidden>
@@ -123,6 +123,33 @@
           <li class="banner banner--gold"><span>Your logo here</span></li>
           <li class="banner banner--teal"><span>Your logo here</span></li>
         </ul>
+      </div>
+      <!-- Sponsor tiers from the sponsor pack. Logo size grows with the tier.
+           Leave a tier `hidden` until it has a sponsor; remove `hidden` and add <li> tiles to show it. -->
+      <div class="wrap partners sponsors-row">
+        <h2 class="partners__title">Sponsored by</h2>
+        <div class="tier tier--king" hidden>
+          <h3 class="tier__name">King Duck</h3>
+          <ul class="partners__list"></ul>
+        </div>
+        <div class="tier tier--gold" hidden>
+          <h3 class="tier__name">Gold Duck</h3>
+          <ul class="partners__list"></ul>
+        </div>
+        <div class="tier tier--silver">
+          <h3 class="tier__name">Silver Duck</h3>
+          <ul class="partners__list">
+            <li><a class="partner partner--sponsor px-box" href="https://www.databricks.com/" target="_blank" rel="noopener"><img src="assets/sponsors/databricks.svg" alt="Databricks" width="132" height="22"></a></li>
+          </ul>
+        </div>
+        <div class="tier tier--bronze" hidden>
+          <h3 class="tier__name">Bronze Duck</h3>
+          <ul class="partners__list"></ul>
+        </div>
+        <div class="tier tier--supporter" hidden>
+          <h3 class="tier__name">Supporters</h3>
+          <ul class="partners__list"></ul>
+        </div>
       </div>
       <div class="wrap partners">
         <h2 class="partners__title">In partnership with</h2>
