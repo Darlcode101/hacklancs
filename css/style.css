@@ -342,6 +342,7 @@ h1 {
 .tier--bronze li { flex-basis: 240px; } .tier--bronze .partner--sponsor { --h: 112px; --logo: 40px; padding: 0 32px; }
 /* square logos (e.g. RS) sit taller so the mark matches a wordmark's weight; RS needs its red square kept whole, 32px minimum */
 .partner--square img { width: auto; height: calc(var(--logo) * 1.8); max-height: none; }
+.supporters .partners__title { font-size: clamp(1.4rem, 3vw, 1.75rem); }
 .tier--supporter li { flex-basis: 180px; } .tier--supporter .partner--sponsor { --h: 88px; --logo: 30px; padding: 0 24px; }
 .banner--rose { --c: var(--accent); }
 .banner--gold { --c: var(--window); }
